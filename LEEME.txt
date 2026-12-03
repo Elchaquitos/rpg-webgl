@@ -1,0 +1,14 @@
+RPG para navegador (Unity WebGL)
+
+Esta carpeta contiene la página y todos los archivos del juego. Sube todo su contenido junto a un hosting web estático; el archivo de entrada es index.html.
+
+No abras index.html directamente con file://. El hosting debe servirlo por HTTPS o HTTP, como hace una página web normal. El formato WebGL incluye respaldo de descompresión para servidores estáticos comunes.
+
+Controles:
+- WASD o flechas: mover
+- Espacio: atacar
+- I: inventario
+- E: hablar con el vendedor
+- Escape: cerrar ventanas
+
+La partida se guarda en el almacenamiento local de ese navegador. No se comparte con MySQL, con otros navegadores ni con la versión de Windows. Si se borran los datos del sitio, se borra esa partida.
